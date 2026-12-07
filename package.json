@@ -1,0 +1,24 @@
+{
+  "name": "Happy Christmas",
+  "version": "1.0.0",
+  "description": "ASCII-art style 3D Christmas tree animation rendered on canvas.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "christmas",
+    "tree",
+    "animation",
+    "canvas",
+    "ascii"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
