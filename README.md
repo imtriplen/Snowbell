@@ -71,7 +71,7 @@ because the holidays deserve something handmade. Thank you for spending a moment
 Now go be warm, and go be kind.
 
 <p align="center">
-  <img src="assets/santa.jpg" alt="Santa in his sleigh" width="100%">
+  <img src="assets/santas.jpg" alt="Santa in his sleigh" width="100%">
 </p>
 
 ---
