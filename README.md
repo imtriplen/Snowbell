@@ -76,4 +76,3 @@ Now go be warm, and go be kind.
 
 ---
 
-*Made with love. Happy Christmas.*
